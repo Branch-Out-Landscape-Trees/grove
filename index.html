@@ -2,13 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌳</text></svg>"
-    />
+    <!-- Square tile first for Slack and other apps that fetch the icon on their own -->
+    <link rel="icon" type="image/png" href="/tree-tile.png" />
+    <!-- Browser tab icon: the tree emoji (listed per theme so browsers prefer it over the tile) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌳</text></svg>" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌳</text></svg>" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/tree-tile.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Branch Out Landscape & Trees</title>
+    <meta name="description" content="BOLT offers professional tree care, landscaping, and maintenance services." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Branch Out Landscape & Trees" />
+    <meta property="og:title" content="Branch Out Landscape & Trees" />
+    <meta property="og:description" content="Professional tree care, landscaping, and maintenance services." />
+    <meta property="og:url" content="https://boltscape.com/" />
+    <meta property="og:image" content="https://boltscape.com/og-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BOLT Branch Out Landscape &amp; Trees logo: a tree with a lightning bolt on a dark teal background" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script>
       // Prevent dark mode flicker by applying dark class immediately since app defaults to dark mode
       ;(function () {
