@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Phone, Mail, TreePine, Scissors, Shovel, Truck, Star, CheckCircle, Clock } from "lucide-react"
 import ThemeToggle from "../theme/ThemeToggle"
+import boltBanner from "@/assets/images/bolt-banner-2.webp"
+import zachInTractor from "@/assets/images/zach-in-tractor.webp"
 
 const Home = () => {
   return (
@@ -73,7 +75,7 @@ const Home = () => {
             </div>
             <div className="relative">
               <img
-                src="https://canopy.boltscape.com/images/bolt-banner-2.png"
+                src={boltBanner}
                 alt="BOLT - Branch Out Landscape & Trees"
                 width={600}
                 height={500}
@@ -154,7 +156,7 @@ const Home = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <img
-                src="https://canopy.boltscape.com/images/zach-in-tractor.png"
+                src={zachInTractor}
                 alt="BOLT team member operating professional tree service equipment with specialized tractor and bucket lift"
                 width={500}
                 height={400}
