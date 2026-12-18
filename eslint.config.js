@@ -6,7 +6,7 @@ import tseslint from "typescript-eslint"
 import { globalIgnores } from "eslint/config"
 
 export default tseslint.config([
-  globalIgnores(["dist"]),
+  globalIgnores(["dist", "playwright-report", "test-results"]),
   {
     files: ["**/*.{ts,tsx}"],
     extends: [
@@ -19,5 +19,11 @@ export default tseslint.config([
       ecmaVersion: 2020,
       globals: globals.browser,
     },
+  },
+  // shadcn/ui files export variant helpers next to components, and the context files export their hook next to
+  // the provider. That is intentional, so the dev-only fast-refresh rule is off for them.
+  {
+    files: ["src/components/ui/**", "src/context/**"],
+    rules: { "react-refresh/only-export-components": "off" },
   },
 ])

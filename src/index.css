@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "@fontsource-variable/inter";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -121,4 +122,35 @@
 
 .lucide {
   @apply flex-shrink-0;
+}
+
+/* Brand colors taken from the BOLT logo: deep teal, steel blue, and a lightning-amber accent */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-bolt-950: #031417;
+  --color-bolt-900: #051b1f;
+  --color-bolt-800: #0b3032;
+  --color-bolt-700: #0e393a;
+  --color-bolt-600: #176163;
+  --color-bolt-300: #94bdca;
+  --color-bolt-100: #dff0f2;
+  --color-bolt-50: #f1f8f9;
+  --color-spark: #ffc933;
+  --color-spark-600: #ffb300;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* A clear keyboard focus ring in the lightning color, with a gap so it shows on any background */
+.site :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--color-spark);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
